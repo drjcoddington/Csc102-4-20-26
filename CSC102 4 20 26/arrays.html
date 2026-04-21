@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src = "arrays.js"></script>
+    <title>Arrays</title>
+</head>
+<body>
+    <button onclick = "startArray()">Arrays</button>
+    <br>
+    <button id = "show" onclick = "showArray()">show shopping list</button>
+    <button id = "addFront" onclick = "addFront()">add to front</button>
+    <button id = "addBack" onclick = "addBack()">add to back</button>
+    <button id = "remFront" onclick = "remFront()"> remove from front</button>
+    <button id = "remBack" onclick = "remBack()"> remove from back</button>
+    <button id = "find" onclick = "findItem()"> find out if item is in the list</button>
+    <p id = "result">results go here</p>
+
+    <form id = "formAdd" onsubmit = "return false" hidden>
+
+        Item to add: <input type = "text" id = "addItem"/>
+        <input type = "submit" onclick = "addSpecific()"/>
+    </form>
+</body>
+</html>
